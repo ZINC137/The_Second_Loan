@@ -67,3 +67,10 @@ This scaffold is for a hackathon demonstration on synthetic cases, not real lend
 ## Test cases and demo
 
 The official five-case sample is for format reference only. The final test set must contain 100 distinct synthetic borrowers with valid truth fields. Explain how those cases were generated and what they test. For the 3–5 minute demo, show a synthetic borrower decision, compare the three policies under the portfolio loss constraint, explain simulator assumptions and limits, and present calibration and fairness findings.
+
+## Team Members
+
+1.Shubh Satyam
+2.Shyam Narayan
+3.Smruti Ranjan
+
