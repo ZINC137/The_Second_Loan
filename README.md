@@ -70,7 +70,7 @@ The official five-case sample is for format reference only. The final test set m
 
 ## Team Members
 
-1.Shubh Satyam
-2.Shyam Narayan
-3.Smruti Ranjan
+1. Shubh Satyam
+2. Shyam Narayan
+3. Smruti Ranjan
 
