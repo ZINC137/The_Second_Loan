@@ -7,3 +7,7 @@ data/processed/*
 models/*
 outputs/*
 !outputs/.gitkeep
+zenv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
