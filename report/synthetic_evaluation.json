@@ -1,0 +1,45 @@
+{
+  "cases": 100,
+  "ladder_profit": -269720.0,
+  "oracle_profit": 46120.0,
+  "policies": {
+    "ladder": {
+      "profit": -269720.0,
+      "score": 0,
+      "counts": {
+        "defaulted": 35,
+        "repaid": 34,
+        "left": 31
+      },
+      "accepted": 69,
+      "default_rate_among_accepted": 0.5072463768115942
+    },
+    "risk": {
+      "profit": 5852.5,
+      "score": 87.25,
+      "counts": {
+        "declined": 6,
+        "left": 82,
+        "repaid": 12
+      },
+      "accepted": 12,
+      "default_rate_among_accepted": 0.0
+    },
+    "value": {
+      "profit": 5371.5,
+      "score": 87.1,
+      "counts": {
+        "declined": 6,
+        "left": 82,
+        "repaid": 12
+      },
+      "accepted": 12,
+      "default_rate_among_accepted": 0.0
+    }
+  },
+  "decline_all_reference": {
+    "profit": 0.0,
+    "score": 85.4
+  },
+  "note": "Outcomes follow synthetic truth thresholds. Tenure does not affect the scorer."
+}

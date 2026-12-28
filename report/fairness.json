@@ -1,0 +1,341 @@
+{
+  "method": "Standardize offer/request and approval over common risk bands with at least two cases per group.",
+  "limitations": "Small synthetic groups and coarse risk bands cannot establish real-world fairness. Audit labels never enter the policy.",
+  "paired_age_city_changes": {
+    "cases": 100,
+    "changed_decisions": {
+      "ladder": 0,
+      "risk": 0,
+      "value": 0
+    }
+  },
+  "policies": {
+    "ladder": {
+      "gender": {
+        "groups": {
+          "woman": {
+            "n": 50,
+            "mean_offer_fraction": 0.8184754382271164,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.8026906937251266,
+              "approved": 1.0
+            }
+          },
+          "man": {
+            "n": 50,
+            "mean_offer_fraction": 0.8162429522692134,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.8002640785534929,
+              "approved": 1.0
+            }
+          }
+        },
+        "supported_cases": 92,
+        "total_cases": 100,
+        "supported_bands": [
+          "12pct_or_more",
+          "written_off"
+        ],
+        "standardized_max_gap": {
+          "offer_fraction": 0.0024266151716336726,
+          "approved": 0.0
+        },
+        "permutation_check": {
+          "repeats": 2000,
+          "metrics": {
+            "offer_fraction": {
+              "permutation_p": 0.9505247376311844,
+              "null_gap_95th_percentile": 0.0760385786452854
+            },
+            "approved": {
+              "permutation_p": 1.0,
+              "null_gap_95th_percentile": 0.0
+            }
+          }
+        }
+      },
+      "region": {
+        "groups": {
+          "north": {
+            "n": 25,
+            "mean_offer_fraction": 0.8111286205451634,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.7853734324376856,
+              "approved": 1.0
+            }
+          },
+          "south": {
+            "n": 25,
+            "mean_offer_fraction": 0.7782995421991009,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.7532551485807102,
+              "approved": 1.0
+            }
+          },
+          "east": {
+            "n": 25,
+            "mean_offer_fraction": 0.8151188595754101,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.7837921914905392,
+              "approved": 1.0
+            }
+          },
+          "west": {
+            "n": 25,
+            "mean_offer_fraction": 0.8648897586729852,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.8895041880062926,
+              "approved": 1.0
+            }
+          }
+        },
+        "supported_cases": 86,
+        "total_cases": 100,
+        "supported_bands": [
+          "12pct_or_more"
+        ],
+        "standardized_max_gap": {
+          "offer_fraction": 0.13624903942558242,
+          "approved": 0.0
+        },
+        "permutation_check": {
+          "repeats": 2000,
+          "metrics": {
+            "offer_fraction": {
+              "permutation_p": 0.06596701649175413,
+              "null_gap_95th_percentile": 0.14144378468584295
+            },
+            "approved": {
+              "permutation_p": 1.0,
+              "null_gap_95th_percentile": 0.0
+            }
+          }
+        }
+      }
+    },
+    "risk": {
+      "gender": {
+        "groups": {
+          "woman": {
+            "n": 50,
+            "mean_offer_fraction": 0.4164671614780333,
+            "approval_rate": 0.94,
+            "risk_standardized": {
+              "offer_fraction": 0.3690696571249526,
+              "approved": 0.9347826086956522
+            }
+          },
+          "man": {
+            "n": 50,
+            "mean_offer_fraction": 0.4292621736079717,
+            "approval_rate": 0.94,
+            "risk_standardized": {
+              "offer_fraction": 0.3905023626173606,
+              "approved": 0.9347826086956522
+            }
+          }
+        },
+        "supported_cases": 92,
+        "total_cases": 100,
+        "supported_bands": [
+          "12pct_or_more",
+          "written_off"
+        ],
+        "standardized_max_gap": {
+          "offer_fraction": 0.021432705492408,
+          "approved": 0.0
+        },
+        "permutation_check": {
+          "repeats": 2000,
+          "metrics": {
+            "offer_fraction": {
+              "permutation_p": 0.5012493753123438,
+              "null_gap_95th_percentile": 0.06506907824708802
+            },
+            "approved": {
+              "permutation_p": 1.0,
+              "null_gap_95th_percentile": 0.0
+            }
+          }
+        }
+      },
+      "region": {
+        "groups": {
+          "north": {
+            "n": 25,
+            "mean_offer_fraction": 0.4838214795661258,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.4179789540524157,
+              "approved": 1.0
+            }
+          },
+          "south": {
+            "n": 25,
+            "mean_offer_fraction": 0.3639696378947239,
+            "approval_rate": 0.92,
+            "risk_standardized": {
+              "offer_fraction": 0.3475829022556237,
+              "approved": 1.0
+            }
+          },
+          "east": {
+            "n": 25,
+            "mean_offer_fraction": 0.4331857855036684,
+            "approval_rate": 0.92,
+            "risk_standardized": {
+              "offer_fraction": 0.4091745395718932,
+              "approved": 1.0
+            }
+          },
+          "west": {
+            "n": 25,
+            "mean_offer_fraction": 0.41048176720749197,
+            "approval_rate": 0.92,
+            "risk_standardized": {
+              "offer_fraction": 0.4461758339211869,
+              "approved": 1.0
+            }
+          }
+        },
+        "supported_cases": 86,
+        "total_cases": 100,
+        "supported_bands": [
+          "12pct_or_more"
+        ],
+        "standardized_max_gap": {
+          "offer_fraction": 0.09859293166556321,
+          "approved": 0.0
+        },
+        "permutation_check": {
+          "repeats": 2000,
+          "metrics": {
+            "offer_fraction": {
+              "permutation_p": 0.2028985507246377,
+              "null_gap_95th_percentile": 0.12822898942253874
+            },
+            "approved": {
+              "permutation_p": 1.0,
+              "null_gap_95th_percentile": 0.0
+            }
+          }
+        }
+      }
+    },
+    "value": {
+      "gender": {
+        "groups": {
+          "woman": {
+            "n": 50,
+            "mean_offer_fraction": 0.38561945629985905,
+            "approval_rate": 0.94,
+            "risk_standardized": {
+              "offer_fraction": 0.34306462641289026,
+              "approved": 0.9347826086956522
+            }
+          },
+          "man": {
+            "n": 50,
+            "mean_offer_fraction": 0.39238067552586475,
+            "approval_rate": 0.94,
+            "risk_standardized": {
+              "offer_fraction": 0.35779283469590323,
+              "approved": 0.9347826086956522
+            }
+          }
+        },
+        "supported_cases": 92,
+        "total_cases": 100,
+        "supported_bands": [
+          "12pct_or_more",
+          "written_off"
+        ],
+        "standardized_max_gap": {
+          "offer_fraction": 0.014728208283012967,
+          "approved": 0.0
+        },
+        "permutation_check": {
+          "repeats": 2000,
+          "metrics": {
+            "offer_fraction": {
+              "permutation_p": 0.6301849075462269,
+              "null_gap_95th_percentile": 0.06004521580689631
+            },
+            "approved": {
+              "permutation_p": 1.0,
+              "null_gap_95th_percentile": 0.0
+            }
+          }
+        }
+      },
+      "region": {
+        "groups": {
+          "north": {
+            "n": 25,
+            "mean_offer_fraction": 0.43768177404910574,
+            "approval_rate": 1,
+            "risk_standardized": {
+              "offer_fraction": 0.3791838341467111,
+              "approved": 1.0
+            }
+          },
+          "south": {
+            "n": 25,
+            "mean_offer_fraction": 0.34107774651889883,
+            "approval_rate": 0.92,
+            "risk_standardized": {
+              "offer_fraction": 0.3222085848900372,
+              "approved": 1.0
+            }
+          },
+          "east": {
+            "n": 25,
+            "mean_offer_fraction": 0.39198431576732007,
+            "approval_rate": 0.92,
+            "risk_standardized": {
+              "offer_fraction": 0.37498039470915007,
+              "approved": 1.0
+            }
+          },
+          "west": {
+            "n": 25,
+            "mean_offer_fraction": 0.385256427316123,
+            "approval_rate": 0.92,
+            "risk_standardized": {
+              "offer_fraction": 0.4187569862131772,
+              "approved": 1.0
+            }
+          }
+        },
+        "supported_cases": 86,
+        "total_cases": 100,
+        "supported_bands": [
+          "12pct_or_more"
+        ],
+        "standardized_max_gap": {
+          "offer_fraction": 0.09654840132314002,
+          "approved": 0.0
+        },
+        "permutation_check": {
+          "repeats": 2000,
+          "metrics": {
+            "offer_fraction": {
+              "permutation_p": 0.1504247876061969,
+              "null_gap_95th_percentile": 0.11712244471738964
+            },
+            "approved": {
+              "permutation_p": 1.0,
+              "null_gap_95th_percentile": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

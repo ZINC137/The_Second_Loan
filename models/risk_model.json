@@ -1,0 +1,26 @@
+{
+  "features": [
+    "last_severity",
+    "mean_severity",
+    "max_severity",
+    "fraction_late",
+    "amount_to_previous",
+    "amount_to_annual_income",
+    "closed_count"
+  ],
+  "coefficients": [
+    0.6413473279735021,
+    -1.3254829351668889,
+    0.4429683520701442,
+    0.5675791010341616,
+    0.33218710353188863,
+    -0.1643990797594926,
+    -0.6870539099502735
+  ],
+  "intercept": -2.740664798238408,
+  "calibration_slope": 1.0416966427262697,
+  "calibration_intercept": 0.10325594384725527,
+  "seed": 42,
+  "target": "Home Credit current loan payment difficulties",
+  "source": "Home Credit Default Risk"
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Home Credit Default Risk previous_application.csv",
+  "applications_sha256": "5046cd657ee04df2eaa6dc8308ae86be6b3b1763674a3f63574886a2f2896505",
+  "input_rows": 1670214,
+  "approved_application_rows": 939006,
+  "successive_application_pairs": 550776,
+  "approved_fraction_quantiles": [
+    0.959,
+    1.0,
+    1.0
+  ],
+  "successive_amount_ratio_quantiles": [
+    0.705,
+    1.354,
+    2.714,
+    4.965,
+    6.61
+  ],
+  "tenure_month_quantiles": [
+    10.0,
+    12.0,
+    18.0
+  ],
+  "limitation": "Application and approval patterns do not establish repayment or borrower acceptance."
+}

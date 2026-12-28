@@ -1,0 +1,182 @@
+{
+  "risk_conditional_on_acceptance": {
+    "n": 6189,
+    "observed": 0.4958797867183713,
+    "predicted": 0.4898666612220205,
+    "brier": 0.15561318849928235
+  },
+  "risk_calibration_bins": [
+    {
+      "range": [
+        0,
+        0.04
+      ],
+      "n": 316,
+      "observed": 0.03164556962025317,
+      "predicted": 0.022691748457876817,
+      "brier": 0.03090574934735605
+    },
+    {
+      "range": [
+        0.04,
+        0.08
+      ],
+      "n": 347,
+      "observed": 0.04899135446685879,
+      "predicted": 0.0604519422850492,
+      "brier": 0.04633811766621491
+    },
+    {
+      "range": [
+        0.08,
+        0.15
+      ],
+      "n": 513,
+      "observed": 0.11306042884990253,
+      "predicted": 0.11231106997227437,
+      "brier": 0.10035541265193589
+    },
+    {
+      "range": [
+        0.15,
+        0.3
+      ],
+      "n": 850,
+      "observed": 0.23058823529411765,
+      "predicted": 0.22663899482722102,
+      "brier": 0.17642490515443282
+    },
+    {
+      "range": [
+        0.3,
+        1
+      ],
+      "n": 4163,
+      "observed": 0.6697093442229162,
+      "predicted": 0.6613928958247823,
+      "brier": 0.17674777418361912
+    }
+  ],
+  "acceptance": {
+    "n": 12000,
+    "observed": 0.51575,
+    "predicted": 0.5216656042344512,
+    "brier": 0.10868415134332554
+  },
+  "note": "Independent synthetic validation. Buffer and policy selection are assumptions.",
+  "policy_comparison": {
+    "cases": 1000,
+    "oracle_profit": 664539.2,
+    "policies": {
+      "ladder": {
+        "profit": -2088625.0,
+        "counts": {
+          "repaid": 467,
+          "left": 275,
+          "defaulted": 258
+        },
+        "selected_offer_risk": {
+          "n": 725,
+          "observed": 0.35586206896551725,
+          "predicted": 0.1098689890062183,
+          "brier": 0.2910085742073041
+        },
+        "selected_offer_acceptance": {
+          "n": 1000,
+          "observed": 0.725,
+          "predicted": 0.760680285061481,
+          "brier": 0.14779946379129436
+        },
+        "score": 0
+      },
+      "legacy_risk": {
+        "profit": -1136701.25,
+        "counts": {
+          "declined": 90,
+          "left": 512,
+          "repaid": 284,
+          "defaulted": 114
+        },
+        "selected_offer_risk": {
+          "n": 398,
+          "observed": 0.2864321608040201,
+          "predicted": 0.07242955528210124,
+          "brier": 0.2509348700938429
+        },
+        "selected_offer_acceptance": {
+          "n": 910,
+          "observed": 0.43736263736263736,
+          "predicted": 0.4627080963957615,
+          "brier": 0.09706726355830092
+        },
+        "score": 34.58
+      },
+      "legacy_value": {
+        "profit": -1052724.25,
+        "counts": {
+          "declined": 349,
+          "left": 273,
+          "repaid": 271,
+          "defaulted": 107
+        },
+        "selected_offer_risk": {
+          "n": 378,
+          "observed": 0.2830687830687831,
+          "predicted": 0.06876816611028322,
+          "brier": 0.24908195812741696
+        },
+        "selected_offer_acceptance": {
+          "n": 651,
+          "observed": 0.5806451612903226,
+          "predicted": 0.6382743354821262,
+          "brier": 0.1536263895611809
+        },
+        "score": 37.63
+      },
+      "new_risk": {
+        "profit": 69569.35,
+        "counts": {
+          "left": 774,
+          "repaid": 184,
+          "declined": 36,
+          "defaulted": 6
+        },
+        "selected_offer_risk": {
+          "n": 190,
+          "observed": 0.031578947368421054,
+          "predicted": 0.06444374845375062,
+          "brier": 0.03168864628397964
+        },
+        "selected_offer_acceptance": {
+          "n": 964,
+          "observed": 0.1970954356846473,
+          "predicted": 0.231429430277788,
+          "brier": 0.1021781735786124
+        },
+        "score": 78.39
+      },
+      "new_value": {
+        "profit": 45152.0,
+        "counts": {
+          "left": 831,
+          "repaid": 130,
+          "declined": 36,
+          "defaulted": 3
+        },
+        "selected_offer_risk": {
+          "n": 133,
+          "observed": 0.022556390977443608,
+          "predicted": 0.04788246960235683,
+          "brier": 0.022665841184255953
+        },
+        "selected_offer_acceptance": {
+          "n": 964,
+          "observed": 0.13796680497925312,
+          "predicted": 0.19099008198290876,
+          "brier": 0.09357583383720951
+        },
+        "score": 77.5
+      }
+    }
+  }
+}

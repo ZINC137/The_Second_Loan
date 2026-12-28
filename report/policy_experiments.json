@@ -1,0 +1,185 @@
+{
+  "note": "Independent simulated scenarios. Risk and loss estimates depend on simulator assumptions. Guarded risk uses a 6% modeled default cap and a 1% offer grid. Current policy remains the default after local checker regression.",
+  "experiments": [
+    {
+      "seed": 339012,
+      "cases": 3000,
+      "policies": {
+        "current": {
+          "profit": 118107.45,
+          "principal": 7320520,
+          "default_principal": 450761,
+          "counts": {
+            "repaid": 647,
+            "left": 2210,
+            "declined": 97,
+            "defaulted": 46
+          },
+          "loss_rate": 0.03079
+        },
+        "dense_risk_0.06": {
+          "profit": 145186.6,
+          "principal": 5905511,
+          "default_principal": 272889,
+          "counts": {
+            "repaid": 562,
+            "left": 2310,
+            "declined": 96,
+            "defaulted": 32
+          },
+          "loss_rate": 0.0231
+        },
+        "value_risk_0.04": {
+          "profit": 136422.4,
+          "principal": 3582367,
+          "default_principal": 77629,
+          "counts": {
+            "left": 2500,
+            "repaid": 394,
+            "declined": 96,
+            "defaulted": 10
+          },
+          "loss_rate": 0.01083
+        },
+        "value_risk_0.05": {
+          "profit": 129088.7,
+          "principal": 4463643,
+          "default_principal": 171079,
+          "counts": {
+            "repaid": 463,
+            "left": 2422,
+            "declined": 96,
+            "defaulted": 19
+          },
+          "loss_rate": 0.01916
+        },
+        "value_risk_0.06": {
+          "profit": 130165.4,
+          "principal": 4948387,
+          "default_principal": 213189,
+          "counts": {
+            "repaid": 498,
+            "left": 2382,
+            "declined": 96,
+            "defaulted": 24
+          },
+          "loss_rate": 0.02154
+        },
+        "value_risk_0.07": {
+          "profit": 130165.4,
+          "principal": 4948387,
+          "default_principal": 213189,
+          "counts": {
+            "repaid": 498,
+            "left": 2382,
+            "declined": 96,
+            "defaulted": 24
+          },
+          "loss_rate": 0.02154
+        },
+        "value_risk_0.08": {
+          "profit": 130165.4,
+          "principal": 4948387,
+          "default_principal": 213189,
+          "counts": {
+            "repaid": 498,
+            "left": 2382,
+            "declined": 96,
+            "defaulted": 24
+          },
+          "loss_rate": 0.02154
+        }
+      }
+    },
+    {
+      "seed": 440123,
+      "cases": 3000,
+      "policies": {
+        "current": {
+          "profit": -21827.45,
+          "principal": 6633514,
+          "default_principal": 642733,
+          "counts": {
+            "left": 2250,
+            "repaid": 590,
+            "declined": 104,
+            "defaulted": 56
+          },
+          "loss_rate": 0.04845
+        },
+        "dense_risk_0.06": {
+          "profit": 78655.0,
+          "principal": 5261477,
+          "default_principal": 335307,
+          "counts": {
+            "left": 2348,
+            "repaid": 513,
+            "declined": 103,
+            "defaulted": 36
+          },
+          "loss_rate": 0.03186
+        },
+        "value_risk_0.04": {
+          "profit": 111874.45,
+          "principal": 3155527,
+          "default_principal": 83458,
+          "counts": {
+            "left": 2528,
+            "repaid": 355,
+            "declined": 103,
+            "defaulted": 14
+          },
+          "loss_rate": 0.01322
+        },
+        "value_risk_0.05": {
+          "profit": 119808.4,
+          "principal": 3863315,
+          "default_principal": 133377,
+          "counts": {
+            "left": 2463,
+            "repaid": 412,
+            "declined": 103,
+            "defaulted": 22
+          },
+          "loss_rate": 0.01726
+        },
+        "value_risk_0.06": {
+          "profit": 94159.7,
+          "principal": 4402370,
+          "default_principal": 229016,
+          "counts": {
+            "left": 2417,
+            "repaid": 451,
+            "declined": 103,
+            "defaulted": 29
+          },
+          "loss_rate": 0.02601
+        },
+        "value_risk_0.07": {
+          "profit": 94159.7,
+          "principal": 4402370,
+          "default_principal": 229016,
+          "counts": {
+            "left": 2417,
+            "repaid": 451,
+            "declined": 103,
+            "defaulted": 29
+          },
+          "loss_rate": 0.02601
+        },
+        "value_risk_0.08": {
+          "profit": 94159.7,
+          "principal": 4402370,
+          "default_principal": 229016,
+          "counts": {
+            "left": 2417,
+            "repaid": 451,
+            "declined": 103,
+            "defaulted": 29
+          },
+          "loss_rate": 0.02601
+        }
+      }
+    }
+  ]
+}

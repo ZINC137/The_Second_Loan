@@ -1,76 +1,65 @@
-# The Second Loan
+# The Second Loan — PS-03
 
-A small demo project for making a responsible second-loan offer to a returning borrower. All demo cases must be synthetic. The starter kit's schema and checker are authoritative; update the input/output contracts here after downloading them.
+This prototype chooses a second loan amount and tenure and produces an explanation in English and Hindi. It uses a Home Credit model of payment difficulties and compares three offer policies.
 
-## Project layout
+## Run the entry
 
-```text
-The_Second_Loan/
-├── frontend/                 # Streamlit demo UI
-├── backend/                  # Decision logic and optional API
-├── data/
-│   ├── raw/                   # Public data (do not commit large source files)
-│   ├── processed/
-│   └── synthetic/             # borrowers.jsonl and evaluation-only truth.jsonl
-├── outputs/                   # Generated offers and analysis
-├── notebooks/                 # Exploration only
-├── tests/                     # Schema and policy checks
-├── run.py                     # Required file-based runner
-└── requirements.txt
-```
-
-## Setup
-
-Use Python 3.10 or newer. Create a virtual environment, then install dependencies:
+Use Python 3.11. The runner uses the standard library and the saved JSON files in `models/`.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate       # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+python run.py --input testcases/borrowers.jsonl --output outputs/offers.csv
 ```
 
-## PS-03 starter-kit contract
-
-The official input is JSON Lines. Each case has `case_id`, `profile`, `history`, and `request`. The starter sample also includes a `truth` block for evaluation; `run.py` does not pass it to the offer policy. Output columns must be exactly `case_id,offer_amount,offer_tenure_months,reason_en,reason_hi`. An offer of zero means decline; each explanation must be 1–3 plain sentences, nonempty, and explain how to work toward a higher limit without promising one.
-
-The official starter sample is at `data/synthetic/sample_borrowers.jsonl`. It contains five format examples, not the required 100 test cases. Follow the PS-03 brief for distinct-case and truth-block rules when preparing the final set.
-
-## Run the required policy entry point
+To run the included editable example from the repository root, use
 
 ```bash
-python run.py --input data/synthetic/sample_borrowers.jsonl --output outputs/offers.csv
+python run.py --input testcases/my_case.jsonl --output my_offers.csv --english-only
 ```
 
-The runner accepts JSON Lines, strips the optional `truth` block before calling the policy, and writes the required columns. The current policy is illustrative, not a trained or validated lending model. Run the official checker before submission.
+Edit `testcases/my_case.jsonl` for this command. The root-level `my_case.jsonl` is a separate example. Omit `--english-only` for the required bilingual submission output.
 
-## Run the demo UI
+For a local English only view, add `--english-only`. The default output includes both languages as required by PS-03.
+
+The runner removes any truth block before making a decision. The output columns are `case_id,offer_amount,offer_tenure_months,reason_en,reason_hi`.
+
+## Model and policies
+
+The default is the risk policy, selected on separate simulated validation cases. The fixed ladder and value policy are also implemented in `run.py`. Offer candidates include patterns derived from previous Home Credit applications. A second model estimates repayment capacity and acceptance from independently generated development scenarios, using the Home Credit difficulty estimate as an input.
+
+The Home Credit holdout ROC AUC is 0.589, indicating weak discrimination. Home Credit has no shared calendar dates for a time based split. The offer model depends on synthetic assumptions and has no real borrower validation. See the [model notes](models/README.md) and `report/offer_model_validation.json` for details.
+
+## Rebuild
+
+Install the dependencies with `pip install -r requirements.txt`. Obtain the Home Credit files under the [competition rules](https://www.kaggle.com/c/home-credit-default-risk/data), then follow the commands in [the model notes](models/README.md). After fitting the Home Credit model, run `python models/train_offer_model.py` to refit the offer model. Raw data is kept outside the repository.
+
+## Optional demo
 
 ```bash
 streamlit run frontend/app.py
 ```
 
-## Data and evaluation
+The demo uses the same decision engine as the runner.
 
-- Use public datasets for research and synthetic borrowers for the demo and test cases.
-- Keep `truth.jsonl` out of the runner and any policy inputs; use it only in offline evaluation.
-- Document the repayment target, time-based split, portfolio loss constraint, choice simulator assumptions, selection bias, and fairness results.
-- The policy comparison should include a fixed step-up ladder, risk-based policy, and value-based policy.
+## Synthetic evaluation
 
-## Deliverables to confirm against the starter kit
+The 100 synthetic cases are in `testcases/borrowers.jsonl`. The offline simulator compares all three policies using the case truth blocks. Separate audit labels support the fairness analysis and never enter the policy.
 
-The brief calls for `run.py`, 100 synthetic test cases, `offers.csv`, three policy comparisons and a borrower-choice simulator with stated limits, English and Hindi explanations, fairness analysis, and a 3–5 minute demo. The starter kit checker and published schema take precedence over this scaffold's provisional format.
+```bash
+python models/evaluate_synthetic.py
+```
 
-## Model, data and limitations
+Results are saved in `report/synthetic_evaluation.json` and `report/fairness.json`. See [the evaluation notes](report/evaluation_notes.md) for findings and limitations.
 
-This scaffold is for a hackathon demonstration on synthetic cases, not real lending decisions. Record the public dataset versions, repayment target, time-based split, calibration results, and fairness findings here before submission. Repayment is observed only for approved loans, so outcomes for rejected applicants are unknown; describe this selection-bias limitation and any reject-inference assumptions. Confirm that prohibited attributes are not policy inputs. Do not claim model performance until a model has been trained and evaluated.
+The starter checker passed case validation and the deterministic run. The default policy scored 87.25 out of 100 on these cases. The score is sensitive to the synthetic assumptions. The memo and deck are intended for separate preparation; the checker will warn when they are absent from `report/`. Confirm that the organizers accept separate uploads for judging.
 
-## Test cases and demo
-
-The official five-case sample is for format reference only. The final test set must contain 100 distinct synthetic borrowers with valid truth fields. Explain how those cases were generated and what they test. For the 3–5 minute demo, show a synthetic borrower decision, compare the three policies under the portfolio loss constraint, explain simulator assumptions and limits, and present calibration and fairness findings.
+To rerun the checker with the downloaded starter kit on macOS, use
+```bash
+unzip -p ~/Downloads/starter-kit.zip bfb_checker.py > /tmp/bfb_checker.py
+python /tmp/bfb_checker.py --problem PS-03 --repo . --run
+```
 
 ## Team Members
 
 1. Shubh Satyam
 2. Shyam Narayan
 3. Smruti Ranjan
-

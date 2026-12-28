@@ -1,0 +1,57 @@
+{
+  "split": "70/15/15 stratified by current application ID, seed 42",
+  "training_applicants": 131640,
+  "calibration_applicants": 28209,
+  "labeled_eligible_applicants": 188058,
+  "unlabeled_eligible_applicants": 29945,
+  "reconstructed_closed_prior_loans": 380105,
+  "holdout": {
+    "n": 28209,
+    "event_rate": 0.07710305221737743,
+    "mean_prediction": 0.07748131618124597,
+    "roc_auc": 0.5886589685106743,
+    "brier": 0.07071881017318131,
+    "log_loss": 0.26841018964923047
+  },
+  "constant_training_rate_brier": 0.07115817155751403,
+  "unlabeled_mean_prediction": 0.07416562941744449,
+  "policy_scenarios": {
+    "ladder": {
+      "offers": 4500,
+      "expected_principal": 58691496.087729245,
+      "expected_loss": 2897078.951138187,
+      "expected_margin": -252212.04186555586,
+      "modeled_loss_rate": 0.04936113652321576
+    },
+    "risk": {
+      "offers": 4500,
+      "expected_principal": 45057916.98225535,
+      "expected_loss": 1563673.155190453,
+      "expected_margin": 532855.3784032626,
+      "modeled_loss_rate": 0.034703627240608055
+    },
+    "value": {
+      "offers": 3751,
+      "expected_principal": 43125284.022234246,
+      "expected_loss": 1372702.6961919717,
+      "expected_margin": 646291.2353005378,
+      "modeled_loss_rate": 0.03183057752116468
+    }
+  },
+  "input_sha256": {
+    "train": "52e96b895b1112e1c853f670e58372719c8441c5ed1c57ac2f7fad559d784f5f",
+    "test": "a36161331d839150a67b6216d4de066f543a3b01a34061507d40e76612e0dec8",
+    "previous": "5046cd657ee04df2eaa6dc8308ae86be6b3b1763674a3f63574886a2f2896505",
+    "installments": "428c2e2496e4d6d697ee8270e98497e5213c41be16d882eed1bc95b133726797",
+    "columns": "eef7665398228a80f7367c9258220c5fbe1038f3f54094244f354d54e2d4fb03"
+  },
+  "limitations": [
+    "TARGET measures payment difficulties on the current loan, not full repayment of a second loan.",
+    "Closure is approximated using original scheduled installments paid by the application date.",
+    "Original schedule version only; revised schedules and credit card records are excluded.",
+    "No shared calendar application dates are available for a true chronological split.",
+    "Only approved loans and applicants with reconstructed closed histories are observed.",
+    "Current granted amount is used in training and candidate offer amount in scoring.",
+    "Policy scenarios use synthetic rupee amounts and assumed acceptance and loss rates."
+  ]
+}

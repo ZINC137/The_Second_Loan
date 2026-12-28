@@ -1,0 +1,63 @@
+{
+  "risk_coefficients": [
+    1.785381324511092,
+    0.8415666582599015,
+    0.9040045863957166,
+    0.0,
+    0.0,
+    1.2100050232281867,
+    0.5255577078362591,
+    0.9487376522336713,
+    -0.6173187034199461,
+    0.4560897647644352,
+    -0.10396757432595816,
+    0.04791370249416357,
+    -0.12305856154931226,
+    0.7415318497759689,
+    5.204256755320589,
+    0.1110485323538666
+  ],
+  "risk_intercept": -0.9367505013485486,
+  "calibration_slope": 1.0144350246269909,
+  "calibration_intercept": -0.09034240613996612,
+  "acceptance_slope": 8.937051231730033,
+  "acceptance_intercept": -5.997088806460382,
+  "risk_buffer": 0.005,
+  "target": "P(offer exceeds simulated repayment capacity | borrower accepts)",
+  "seeds": [
+    74103,
+    85214,
+    96325
+  ],
+  "scenario_counts": [
+    12000,
+    3000,
+    3000
+  ],
+  "home_credit_model": {
+    "features": [
+      "last_severity",
+      "mean_severity",
+      "max_severity",
+      "fraction_late",
+      "amount_to_previous",
+      "amount_to_annual_income",
+      "closed_count"
+    ],
+    "coefficients": [
+      0.6413473279735021,
+      -1.3254829351668889,
+      0.4429683520701442,
+      0.5675791010341616,
+      0.33218710353188863,
+      -0.1643990797594926,
+      -0.6870539099502735
+    ],
+    "intercept": -2.740664798238408,
+    "calibration_slope": 1.0416966427262697,
+    "calibration_intercept": 0.10325594384725527,
+    "seed": 42,
+    "target": "Home Credit current loan payment difficulties",
+    "source": "Home Credit Default Risk"
+  }
+}
