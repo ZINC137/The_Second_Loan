@@ -6,6 +6,8 @@ data/raw/*
 data/processed/*
 models/*
 outputs/*
+/offers.csv
+/offers_english.csv
 !outputs/.gitkeep
 !models/.gitkeep
 !models/risk_model.json
@@ -20,6 +22,4 @@ outputs/*
 !models/train_offer_model.py
 !models/offer_model.json
 zenv/
-__pycache__/
 .ipynb_checkpoints/
-*.pyc
