@@ -16,7 +16,7 @@ To run the included editable example from the repository root, use
 python run.py --input testcases/my_case.jsonl --output my_offers.csv --english-only
 ```
 
-Edit `testcases/my_case.jsonl` for this command. The root-level `my_case.jsonl` is a separate example. Omit `--english-only` for the required bilingual submission output.
+Edit `testcases/my_case.jsonl` for this command. Omit `--english-only` for the required bilingual submission output.
 
 For a local English only view, add `--english-only`. The default output includes both languages as required by PS-03.
 

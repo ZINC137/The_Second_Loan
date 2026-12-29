@@ -8,8 +8,8 @@ models/*
 outputs/*
 /offers.csv
 /offers_english.csv
+/my_offers.csv
 !outputs/.gitkeep
-!models/.gitkeep
 !models/risk_model.json
 !models/evaluation.json
 !models/train_home_credit_risk.py
